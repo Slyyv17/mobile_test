@@ -1,7 +1,8 @@
 {
   "expo": {
-    "name": "401ClassWork",
-    "slug": "401ClassWork",
+    "name": "mobileClass",
+    "slug": "mobileClass",
+    "scheme": "mobileclass",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -23,7 +24,11 @@
       "edgeToEdgeEnabled": true
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+    "favicon": "./assets/favicon.png",
+    "bundler": "metro"
+},
+"plugins": [
+    "expo-router"
+]
   }
 }
