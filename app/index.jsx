@@ -9,7 +9,7 @@ const index = () => {
             <Image source={Logo} style={styles.logo} />
             <Text style={styles.title}>Software Engineering</Text>
             <Text style={styles.title}>Babcock University</Text>
-            <Link href="/about" style={styles.link}>
+            <Link href="/aboutus" style={styles.link}>
                 About Us
             </Link>
         </View>
